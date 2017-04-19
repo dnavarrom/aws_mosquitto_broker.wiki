@@ -1,0 +1,1 @@
+![](https://github.com/dnavarrom/aws_mosquitto_broker/tree/master/img/aws_broker.png)
